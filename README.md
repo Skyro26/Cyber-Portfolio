@@ -3,18 +3,26 @@
 # 🚀 Cyber Portfolio
 
 ### Modern Developer Portfolio with Terminal-Inspired Design
-
-<a href="https://serozr.me/cyber-portfolio" target="_blank">
+**Terminal-inspired | Cyber-themed | Responsive**
+<!-- <a href="https://serozr.me/cyber-portfolio" target="_blank">
   <img src="https://img.shields.io/badge/🌐_Click_to_Check_Live-00CC00?style=for-the-badge&logoColor=black" alt="Live Demo" height="35">
-</a>
+</a> -->
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/network/members)
+<!-- [![GitHub stars](https://img.shields.io/github/stars/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/network/members) -->
 
 <!-- <img alt="Portfolio Preview" src="src\assets\images\mockup.png" width="800px" /> -->
 
 </div>
+
+---
+
+
+## 👋 About This Portfolio
+
+This is my personal **Cyber Portfolio**, designed to showcase my skills as an **IT Support professional and entry-level Network Engineer**.  
+The portfolio features a terminal-inspired UI, modern animations, and a clean cyber-themed design to present my experience, skills, projects, and certifications in a professional way.
 
 ---
 
@@ -55,7 +63,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/serozr/cyber-portfolio.git
+git clone https://github.com/Skyro26/Cyber-Portfolio.git
 cd cyber-portfolio
 
 # Option 1: Open directly
@@ -81,6 +89,8 @@ cyber-portfolio/
 │
 └── src/                  # Source files
   ├── assets/           # Static assets
+  |   └── resume/
+  │       └── preet_vachhani_it_support_resume.pdf
   │   └── images/       # Image files
   │
   ├── css/              # Stylesheets
@@ -159,7 +169,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**serozr** • [GitHub](https://github.com/serozr) • [Twitter](https://twitter.com/serodxr) • [Portfolio](https://www.serozr.me/)
+**serozr** • [GitHub](https://github.com/Skyro26) • [Twitter](https://twitter.com/serodxr) • [Portfolio](https://www.serozr.me/)
 
 ## 💬 Support
 
@@ -169,6 +179,6 @@ Give it a ⭐️ if you like this project! For issues or questions, open an issu
 
 <div align="center">
 
-**Made with ❤️ by [serozr](https://github.com/serozr)**
+<!-- **Made with ❤️ by [Preet](https://github.com/Skyro26)** -->
 
 </div>
