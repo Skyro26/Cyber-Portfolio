@@ -1,0 +1,772 @@
+<!--
+    File: index.html
+    Purpose: Developer portfolio main page
+    Signed by: Preet
+    Date: 2025-10-16
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preet | Developer Portfolio</title>
+    <meta name="description" content="Modern developer portfolio with terminal-inspired design">
+    <meta name="author" content="Preet">
+    <link rel="stylesheet" href="src/css/main.css">
+    <link rel="stylesheet" href="src/css/animations.css">
+</head>
+
+<body>
+    <!-- Terminal Boot Screen - signed: Preet -->
+    <div id="bootScreen" class="boot-screen">
+        <div class="boot-content">
+            <div class="boot-header">
+                <pre class="ascii-art">
+ ____  _____ _   _ _____ _     ___  ____  _____ ____  
+|  _ \| ____| | | | ____| |   / _ \|  _ \| ____|  _ \ 
+| | | |  _| | | | |  _| | |  | | | | |_) |  _| | |_) |
+| |_| | |___| |_| | |___| |__| |_| |  __/| |___|  _ < 
+|____/|_____|\___/|_____|_____\___/|_|   |_____|_| \_\
+                </pre>
+            </div>
+            <div class="boot-terminal">
+                <p><span class="boot-prompt">[SYSTEM]</span> <span class="boot-text">Initializing system...</span></p>
+                <p><span class="boot-prompt">[BOOT]</span> <span class="boot-text">Loading core modules</span> <span
+                        class="boot-dots"></span></p>
+                <p><span class="boot-prompt">[INIT]</span> <span class="boot-text">Mounting file systems</span> <span
+                        class="boot-status boot-ok">[OK]</span></p>
+                <p><span class="boot-prompt">[LOAD]</span> <span class="boot-text">Starting network services</span>
+                    <span class="boot-status boot-ok">[OK]</span>
+                </p>
+                <p><span class="boot-prompt">[EXEC]</span> <span class="boot-text">Loading portfolio.sh</span> <span
+                        class="boot-dots"></span></p>
+                <p><span class="boot-prompt">[INIT]</span> <span class="boot-text">Initializing user interface</span>
+                    <span class="boot-status boot-ok">[OK]</span>
+                </p>
+                <p><span class="boot-prompt">[DONE]</span> <span class="boot-text">System ready</span> <span
+                        class="boot-status boot-ready">[READY]</span></p>
+            </div>
+            <div class="boot-progress">
+                <div class="boot-progress-bar"></div>
+            </div>
+            <p class="boot-footer">Press any key to continue... <span class="boot-sign">— Preet</span></p>
+        </div>
+    </div>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">&gt;_developer.sh <span class="logo-sign">· Preet</span></div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" onclick="closeMenu()">About</a>
+                <a href="#skills" onclick="closeMenu()">Skills</a>
+                <a href="#experience" onclick="closeMenu()">Experience</a>
+                <a href="#education" onclick="closeMenu()">Education</a>
+                <a href="#certifications" onclick="closeMenu()">Certifications</a>
+                <a href="#projects" onclick="closeMenu()">Projects</a>
+                <a href="#blog" onclick="closeMenu()">Blog</a>
+                <a href="#contact" onclick="closeMenu()">Contact</a>
+                <!-- <a href="#resume" onclick="closeMenu()">Resume</a> -->
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <!-- <div class="tag">// web developer & Designer</div> -->
+            <div class="tag">// IT Support & Network Engineer</div>
+            <h1>Preet <small class="inline-sign">(Preet)</small></h1>
+            <p class="subtitle">Building digital experiences — crafted by Preet</p>
+
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-dot dot-red"></div>
+                    <div class="terminal-dot dot-yellow"></div>
+                    <div class="terminal-dot dot-green"></div>
+                </div>
+                <div class="terminal-text">
+                    <p><span class="prompt">$</span> <span class="command">./get_profile.sh</span></p>
+                    <p class="output">Developer with expertise in:</p>
+                    <p class="output"><span class="prompt">&gt;</span> IT Support & Desktop Support</p>
+                    <p class="output"><span class="prompt">&gt;</span> Windows & Server Management</p>
+                    <p class="output"><span class="prompt">&gt;</span> Networking & CCTV Support</p>
+                    <!-- <p class="output"><span class="prompt">&gt;</span> Networking & System Administration</p> -->
+                    <p class="output"><span class="prompt">&gt;</span> Troubleshooting & Security</p>
+                    <p class="output"><span class="prompt">&gt;</span> Web Development</p>
+                    <br>
+                    <p><span class="prompt">$</span> <span class="command">cat contact.txt</span></p>
+                    <p class="output">GitHub: <a href="https://github.com/Skyro26" target="_blank"
+                            class="link">github.com/Skyro</a> <span class="muted">· by Preet</span></p>
+                    <br>
+                    <p><span class="prompt">$</span> <span class="output">_</span><span
+                            style="animation: blink 1s infinite;">|</span></p>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="src/assets/resume/preet_vachhani_it_support_resume.pdf" class="btn btn-primary"
+                    target="_blank" rel="noopener noreferrer">
+                    Get A Resume
+                </a>
+
+                <!-- Quick sign -->
+                <!-- <span class="cta-sign">signed: Preet</span> -->
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Hi! I'm <span class="highlight">Preet</span>, an IT Support professional and entry-level Network
+                        Engineer
+                        with a strong interest in maintaining reliable systems and networks.
+                        <span class="about-sign">— Preet</span>
+                    </p>
+                    <p>
+                        I have a solid foundation in IT support, computer networking, and system troubleshooting.
+                        I specialize in resolving hardware and software issues, supporting users,
+                        and assisting with network configuration, monitoring, and security.
+                        I am passionate about learning new technologies, providing efficient technical support,
+                        and ensuring smooth IT operations.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1+</div>
+                            <div class="stat-label">Years of Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label">Cups of Coffee</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="code-dot dot-red"></div>
+                            <div class="code-dot dot-yellow"></div>
+                            <div class="code-dot dot-green"></div>
+                            <span class="code-title">about.js</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">const</span> <span class="code-variable">IT Professional</span> = {
+                        <span class="code-property">name</span>: <span class="code-string">"Preet"</span>,
+<span class="code-property">role</span>: <span class="code-string">"IT Support / Entry-Level Network Engineer"</span>,
+<span class="code-property">location</span>: <span class="code-string">"Dubai, UAE"</span>,
+<span class="code-property">interests</span>: [
+<span class="code-string">"IT Support Level 1 & 2"</span>,
+<span class="code-string">"Network Engineer"</span>,
+<span class="code-string">"Cybersecurity"</span>,
+<span class="code-string">"Creative Coding"</span>
+<span class="code-string">"Windows OS & System Support"</span>,
+<span class="code-string">"Basic Networking (LAN/WAN)"</span>,
+<span class="code-string">"Printer & Peripheral Support"</span>
+],
+<span class="code-property">currentlyLearning</span>: [
+<span class="code-string">"Network Configuration & Monitoring"</span>,
+<span class="code-string">"TCP/IP, DNS, DHCP"</span>,
+<span class="code-string">"Network Security Basics"</span>
+],
+<span class="code-property">funFact</span>: <span class="code-string">"I enjoy solving technical issues and keeping
+    systems
+    running smoothly"</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category fade-in">
+
+                <!-- IT Support Skills -->
+                <h3>IT Support & Helpdesk</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Hardware & Software Troubleshooting</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Windows OS Support</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>User & Desktop Support</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="85%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Networking Skills -->
+            <div class="skill-category fade-in" style="animation-delay: 0.1s;">
+                <h3>Networking</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>LAN / WAN Fundamentals</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>TCP/IP, DNS, DHCP</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Router & Switch Basics</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="75%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Systems -->
+            <div class="skill-category fade-in" style="animation-delay: 0.2s;">
+                <h3>Systems & Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Active Directory (Basics)</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Printer & Peripheral Support</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>IT Security & Antivirus Basics</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 0%" data-width="70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>IT Support & Application Support</h3>
+                    <div class="timeline-date">2024 - 2025</div>
+                    <p class="timeline-description">
+                        Provided Level 1 IT support to internal users by resolving login, access, and
+                        application-related issues. Installed, configured, and troubleshot Windows 10/11 systems and
+                        common business software. Assisted with user account management, including password resets and
+                        access permissions. Diagnosed and resolved basic LAN and Wi-Fi connectivity issues, ensuring
+                        minimal downtime. Maintained clear documentation of recurring incidents and solutions to reduce
+                        repeat tickets, and collaborated with developers and senior engineers to escalate and resolve
+                        complex technical issues efficiently.
+                    </p>
+                </div>
+            </div>
+
+            <!-- <div class="timeline-item fade-in" style="animation-delay: 0.1s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Frontend Developer</h3>
+                    <div class="timeline-date">2023 - 2024</div>
+                    <p class="timeline-description">
+                        Specialized in creating immersive web experiences with advanced CSS animations and JavaScript
+                        interactions.
+                        Developed multiple creative projects showcasing interactive animations and experimental UI.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in" style="animation-delay: 0.2s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Web Designer</h3>
+                    <div class="timeline-date">2022 - 2023</div>
+                    <p class="timeline-description">
+                        Designed and prototyped user interfaces for various web applications.
+                        Focused on modern design trends and user-centered design principles.
+                    </p>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Cyber Security</h3>
+                    <div class="timeline-date">2025 - Present</div>
+                    <p class="timeline-description">
+                        Learning core cybersecurity concepts including network security fundamentals, basic ethical
+                        hacking, and security best practices.
+                        Focused on understanding common threats, system protection,
+                        and security awareness in IT environments.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in" style="animation-delay: 0.1s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Self-Learning & Online Courses</h3>
+                    <div class="timeline-date">2024 - Present</div>
+                    <p class="timeline-description">
+                        Hands-on learning through labs and projects using Cisco Packet Tracer and Windows environments.
+                        Studied LAN/WAN concepts, TCP/IP, DNS, DHCP, routing basics, and Level 1 IT support workflows.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications & Awards</h2>
+        <div class="certifications-grid">
+
+            <div class="cert-card fade-in">
+                <div class="cert-icon">🏆</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">IT Support</div>
+                        <div class="cert-issuer">Google</div>
+                    </div>
+                </div>
+                <h3>Google IT Support Fundamentals</h3>
+                <p class="cert-description">
+                    Learned core IT support skills including hardware, software troubleshooting,
+                    operating systems, networking basics, and helpdesk workflows.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2024</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.1s;">
+                <div class="cert-icon">🌐</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Networking</div>
+                        <div class="cert-issuer">Cisco</div>
+                    </div>
+                </div>
+                <h3>Introduction to Networks</h3>
+                <p class="cert-description">
+                    Studied networking fundamentals including LAN/WAN concepts,
+                    IP addressing, routing basics, switches, and network troubleshooting.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2024</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.2s;">
+                <div class="cert-icon">🪟</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Systems</div>
+                        <div class="cert-issuer">Microsoft</div>
+                    </div>
+                </div>
+                <h3>Windows Operating System Basics</h3>
+                <p class="cert-description">
+                    Gained hands-on knowledge of Windows installation,
+                    user account management, system settings,
+                    and basic troubleshooting techniques.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2025</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+            <!--<div class="cert-card fade-in" style="animation-delay: 0.1s;">
+                <div class="cert-icon">🔐</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Cybersecurity</div>
+                        <div class="cert-issuer">Coursera</div>
+                    </div>
+                </div>
+                <h3>Ethical Hacking Fundamentals</h3>
+                <p class="cert-description">
+                    Learned penetration testing, vulnerability assessment, and security best practices for web
+                    applications.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2024</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.2s;">
+                <div class="cert-icon">⚛️</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">JavaScript</div>
+                        <div class="cert-issuer">Udemy</div>
+                    </div>
+                </div>
+                <h3>Advanced React & Redux</h3>
+                <p class="cert-description">
+                    Mastered modern React patterns, state management, hooks, and building scalable applications.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2023</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.3s;">
+                <div class="cert-icon">🎨</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Design</div>
+                        <div class="cert-issuer">Google</div>
+                    </div>
+                </div>
+                <h3>UX Design Professional</h3>
+                <p class="cert-description">
+                    Comprehensive training in user research, wireframing, prototyping, and usability testing
+                    methodologies.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2023</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.4s;">
+                <div class="cert-icon">🌐</div>
+                <div class="cert-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Backend</div>
+                        <div class="cert-issuer">Node.js Foundation</div>
+                    </div>
+                </div>
+                <h3>Node.js Application Developer</h3>
+                <p class="cert-description">
+                    Professional certification in building scalable server-side applications with Node.js and Express.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2023</span>
+                    <a href="#" class="cert-link">Verify &rarr;</a>
+                </div>
+            </div>
+
+            <div class="cert-card fade-in" style="animation-delay: 0.5s;">
+                <div class="cert-icon">⭐</div>
+                <div class="cert-badge award-badge">
+                    <div class="cert-badge-inner">
+                        <div class="cert-title">Award</div>
+                        <div class="cert-issuer">Hackathon 2024</div>
+                    </div>
+                </div>
+                <h3>Best UI/UX Design Award</h3>
+                <p class="cert-description">
+                    First place winner for innovative interface design and user experience at the Regional Web Dev
+                    Hackathon.
+                </p>
+                <div class="cert-footer">
+                    <span class="cert-date">2024</span>
+                    <span class="cert-badge-text">🥇 Winner</span>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <h3>🌐 Computer Networking Project – Packet Tracer</h3>
+                <p>Designed and simulated an enterprise-style network using Cisco Packet Tracer,
+                    including routers, switches, servers, VLANs, firewall security,
+                    and basic wireless network management. <span class="project-sign">(by Preet)</span></p>
+                <a href="#" class="project-link">View Project &rarr;</a>
+            </div>
+
+            <div class="project-card fade-in" style="animation-delay: 0.1s;">
+                <h3>🏨 CISCO Hotel Management Network</h3>
+                <p>
+                    Built a hotel network topology with multiple departments,
+                    configured IP addressing, routing, switching,
+                    and documented network design and configurations.
+                </p>
+                <a href="#" class="project-link">View Project &rarr;</a>
+            </div>
+
+            <!-- <div class="project-card fade-in" style="animation-delay: 0.2s;">
+                <h3>🎨 UI/UX Projects</h3>
+                <p>Creative design projects focusing on user experience and modern interface design principles.</p>
+                <a href="#contact" class="project-link">Get Notified &rarr;</a>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- <section id="blog">
+        <h2>Latest Blog Posts</h2>
+        <div class="blog-grid">
+            <div class="blog-card fade-in">
+                <div class="blog-header">
+                    <div class="blog-date">October 15, 2025</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Building Immersive Web Experiences <span class="post-sign">— Preet</span></h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">JavaScript</span>
+                        <span class="blog-tag">CSS Animations</span>
+                        <span class="blog-tag">WebGL</span>
+                    </div>
+                    <p>Exploring advanced techniques for creating psychedelic and interactive web experiences using
+                        vanilla JavaScript and CSS...</p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+
+            <div class="blog-card fade-in" style="animation-delay: 0.1s;">
+                <div class="blog-header">
+                    <div class="blog-date">October 10, 2025</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Modern Web Design Trends</h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">UI/UX</span>
+                        <span class="blog-tag">Design</span>
+                        <span class="blog-tag">Trends</span>
+                    </div>
+                    <p>A deep dive into cyberpunk aesthetics, glassmorphism, and terminal-inspired designs that are
+                        shaping the future of web...</p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+
+            <div class="blog-card fade-in" style="animation-delay: 0.2s;">
+                <div class="blog-header">
+                    <div class="blog-date">October 5, 2025</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Performance Optimization Tips</h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">Performance</span>
+                        <span class="blog-tag">Optimization</span>
+                        <span class="blog-tag">Best Practices</span>
+                    </div>
+                    <p>Learn how to optimize heavy animations and interactive elements without sacrificing visual appeal
+                        and user experience...</p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="blog">
+        <h2>Latest Blog Posts</h2>
+        <div class="blog-grid">
+
+            <div class="blog-card fade-in">
+                <div class="blog-header">
+                    <div class="blog-date">January 10, 2025</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Common IT Support Issues & How to Fix Them <span class="post-sign">— Preet</span></h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">IT Support</span>
+                        <span class="blog-tag">Troubleshooting</span>
+                        <span class="blog-tag">Helpdesk</span>
+                    </div>
+                    <p>
+                        A practical guide covering common Level 1 IT support issues such as login problems,
+                        printer errors, slow systems, and basic network connectivity troubleshooting.
+                    </p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+
+            <div class="blog-card fade-in" style="animation-delay: 0.1s;">
+                <div class="blog-header">
+                    <div class="blog-date">January 5, 2025</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Understanding LAN, WAN & Basic Networking</h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">Networking</span>
+                        <span class="blog-tag">LAN</span>
+                        <span class="blog-tag">WAN</span>
+                    </div>
+                    <p>
+                        An easy-to-understand explanation of LAN, WAN, IP addressing,
+                        switches, and routers for beginners entering networking and IT support roles.
+                    </p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+
+            <div class="blog-card fade-in" style="animation-delay: 0.2s;">
+                <div class="blog-header">
+                    <div class="blog-date">December 28, 2024</div>
+                </div>
+                <div class="blog-body">
+                    <h3>Windows Troubleshooting Basics for IT Support</h3>
+                    <div class="blog-tags">
+                        <span class="blog-tag">Windows</span>
+                        <span class="blog-tag">Desktop Support</span>
+                        <span class="blog-tag">IT Support</span>
+                    </div>
+                    <p>
+                        Covers essential Windows 10/11 troubleshooting steps including
+                        login issues, system errors, software installation problems,
+                        and performance optimization techniques.
+                    </p>
+                    <a href="#" class="project-link">Read More &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-grid">
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <a href="mailto:Preet@example.com">Preetvachhani260@gmail.com</a>
+                    <div class="contact-note">preferred contact: <strong>Preet</strong></div>
+                </div>
+
+                <div class="contact-item fade-in" style="animation-delay: 0.1s;">
+                    <div class="contact-icon">💼</div>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/Skyro260" target="_blank">github.com/Skyro260</a>
+                </div>
+
+                <div class="contact-item fade-in" style="animation-delay: 0.2s;">
+                    <div class="contact-icon">🔗</div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://linkedin.com/in/preet-vachhani" target="_blank">linkedin.com/in/preet-vachhani</a>
+                </div>
+
+                <!-- <div class="contact-item fade-in" style="animation-delay: 0.3s;">
+                    <div class="contact-icon">🐦</div>
+                    <h3>Twitter</h3>
+                    <a href="https://twitter.com/serodxr" target="_blank">@Preet</a>
+                </div> -->
+            </div>
+
+            <div class="contact-form fade-in">
+                <form id="contactForm" action="https://formspree.io/f/xykkvybr" method="POST">
+                    <div class="form-group">
+                        <label>$ name --input</label>
+                        <input type="text" name="name" placeholder="Preet" required>
+                        <small class="field-sign">Signed by Preet</small>
+                    </div>
+                    <div class="form-group">
+                        <label>$ email --input</label>
+                        <input type="email" name="email" placeholder="Preet@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>$ message --input</label>
+                        <textarea name="message" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <!-- Terminal-style form response -->
+                <!-- <div id="formResponse" class="terminal-response hidden">
+                    <p><span class="prompt">$</span> send_message.sh</p>
+                    <p class="output typing" id="responseText"></p>
+                </div> -->
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 <span class="signature">Preet</span>. All rights reserved.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Made with ❤️ using HTML, CSS & JavaScript</p>
+        <p style="margin-top: 0.25rem; font-size: 0.8rem; color: #bbb;">Site signed and maintained by
+            <strong>Preet</strong>
+        </p>
+    </footer>
+
+
+    <script src="src/js/main.js"></script>
+
+    <!-- Terminal Popup Response -->
+    <div id="terminalModal" class="terminal-modal hidden">
+        <div class="terminal-modal-content">
+            <div class="terminal-header-alert">
+                <div class="terminal-dot-alert dot-red"></div>
+                <div class="terminal-dot-alert dot-yellow"></div>
+                <div class="terminal-dot-alert dot-green"></div>
+                <span class="code-title">terminal</span>
+            </div>
+            <div class="terminal-body">
+                <p><span class="prompt">$</span> send_message.sh</p>
+                <p class="output typing" id="modalResponseText"></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
+<!-- End of file - signed: Preet -->
