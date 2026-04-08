@@ -130,7 +130,7 @@
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View Projects</a>
                 <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                <a href="src/assets/resume/PreetVachhani_ITSupport_2026.pdf" class="btn btn-primary" target="_blank"
+                <a href="#" class="btn btn-primary" target="_blank"
                     rel="noopener noreferrer">
                     Get A Resume
                 </a>
@@ -462,7 +462,11 @@
                 </p>
                 <div class="cert-footer">
                     <span class="cert-date">2026</span>
-                    <a href="src/assets/certificates/Basel_osint_Certificate" class="cert-link">Verify &rarr;</a>
+                    <a href="src/assets/certificates/Basel_osint_certificate.pdf" 
+                    class="cert-link" 
+                    onclick="openCert(event, this.href)">
+                    View →
+                    </a>
                 </div>
             </div>
 
@@ -480,8 +484,13 @@
                     IP addressing, routing basics, switches, and network troubleshooting.
                 </p>
                 <div class="cert-footer">
-                    <span class="cert-date">2024</span>
-                    <a href="src/assets/certificates/Cisco_networking_certificate" class="cert-link">Verify &rarr;</a>
+                    <span class="cert-date">2025</span>
+                    <a href="src/assets/certificates/Cisco_networking_certificate.pdf" 
+                    class="cert-link" 
+                    onclick="openCert(event, this.href)">
+                    View →
+                    </a>
+                    <!-- <a href="src/assets/certificates/Cisco_networking_certificate.pdf" class="cert-link">Verify &rarr;</a> -->
                 </div>
             </div>
 
@@ -519,6 +528,7 @@
                 <div class="cert-footer">
                     <span class="cert-date">2026</span>
                     <a href="#" class="cert-link">IN Progress &rarr;</a>
+                    <!-- <a href="#" class="project-link">Read More &rarr;</a> -->
                 </div>
             </div>
 
@@ -619,15 +629,15 @@
                 <a href="#" class="project-link">View Project &rarr;</a>
             </div>
 
-            <!-- <div class="project-card fade-in" style="animation-delay: 0.2s;">
+            <div class="project-card fade-in" style="animation-delay: 0.2s;">
                 <h3>🎨 UI/UX Projects</h3>
                 <p>Creative design projects focusing on user experience and modern interface design principles.</p>
                 <a href="#contact" class="project-link">Get Notified &rarr;</a>
-            </div> -->
-        <!-- </div>
-    </section> -->
-
-    <!-- <section id="blog">
+            </div>
+        </div>
+    </section>
+    
+    <section id="blog">
         <h2>Latest Blog Posts</h2>
         <div class="blog-grid">
             <div class="blog-card fade-in">
@@ -830,6 +840,11 @@
                 <p class="output typing" id="modalResponseText"></p>
             </div>
         </div>
+    </div>
+
+    <div id="certModal" class="cert-modal">
+        <span class="close-btn" onclick="closeCert()">&times;</span>
+        <iframe id="certImage" class="cert-modal-content"></iframe>
     </div>
 
 </body>

@@ -73,6 +73,40 @@ function toggleMenu() {
     navLinks.classList.toggle('active');
 }
 
+function openCert(event, src) {
+    event.preventDefault();
+
+    const modal = document.getElementById("certModal");
+    const viewer = document.getElementById("certImage");
+
+    viewer.src = src + "#toolbar=0&navpanes=0&scrollbar=0"; // 🔥 FIX
+    modal.style.display = "block";
+
+    // 🔥 disable background scroll
+    document.body.style.overflow = "hidden";
+}
+
+function closeCert() {
+    const modal = document.getElementById("certModal");
+    const viewer = document.getElementById("certImage");
+
+    modal.style.display = "none";
+    viewer.src = ""; // reset
+
+    // 🔥 enable scroll again
+    document.body.style.overflow = "auto";
+}
+
+window.addEventListener("click", function(event) {
+    const modal = document.getElementById("certModal");
+    const viewer = document.getElementById("certImage");
+
+    // if clicked outside iframe → close
+    if (event.target === modal) {
+        closeCert();
+    }
+});
+
 function closeMenu() {
     const navLinks = document.getElementById('navLinks');
     navLinks.classList.remove('active');
