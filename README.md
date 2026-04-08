@@ -6,31 +6,37 @@
 
 **Terminal-inspired | Cyber-themed | Fully Responsive**
 
-<!-- Live Demo (add when deployed)
-<a href="https://your-portfolio-link.com" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Live_Demo-00FF8C?style=for-the-badge&logoColor=black" height="35">
-</a>
--->
-
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Built With](https://img.shields.io/badge/Built%20With-HTML%20%7C%20CSS%20%7C%20JS-00FF8C)
-![Status](https://img.shields.io/badge/Status-Active-00D9FF)
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+Hi, I'm **Preet**, a passionate **Cyber Investigator and OSINT Analyst** with a strong interest in uncovering digital footprints, analyzing cyber threats, and understanding attacker infrastructure.
+
+* 🕵️ I specialize in **OSINT (Open-Source Intelligence)** and cyber investigations
+* 🌐 Experienced in **DNS, WHOIS, IP intelligence & network analysis**
+* ⚡ Focused on **phishing investigation and fraud detection**
+* 🧠 Building skills in **Threat Intelligence & Offensive Security**
+* 🔍 Actively learning through **hands-on labs (CSI Linux, Kali Linux)**
+
+I enjoy breaking down complex cyber activities into structured intelligence and continuously improving my analytical and investigative skills.
+
+---
+
 ## 👋 About This Portfolio
 
-This is my personal **Cybersecurity Portfolio**, designed to showcase my skills in:
+This is my personal **Cybersecurity Portfolio**, designed to showcase my work and skills in:
 
-* 🕵️ **Cyber Investigation**
-* 🌐 **OSINT & Digital Intelligence**
-* ⚡ **Threat Intelligence & Analysis**
-* 🛡️ **Offensive Security Basics**
-* 🌍 **Network & Infrastructure Analysis**
+* Cyber Investigation
+* OSINT & Digital Intelligence
+* Threat Intelligence & Analysis
+* Network & Infrastructure Security
 
-The portfolio features a **terminal-inspired cyber UI**, smooth animations, and a structured layout to present my experience, certifications, and research work professionally.
+The portfolio uses a **terminal-inspired cyber UI** with modern animations to present my experience and certifications in a clean and professional way.
 
 ---
 
@@ -45,19 +51,19 @@ The portfolio features a **terminal-inspired cyber UI**, smooth animations, and 
 * Terminal boot animation 🔥
 * Cyberpunk theme (`#00FF8C`, `#00D9FF`)
 * Glassmorphism UI
-* Smooth scroll & fade animations
-* Fully responsive (mobile + desktop)
+* Smooth scroll animations
+* Fully responsive design
 
 </td>
 <td width="50%">
 
 ### 🧠 Functionality
 
-* Interactive certificate viewer (modal)
-* Background scroll lock on modal
+* Interactive certificate modal viewer
+* Background scroll lock
 * Click-outside-to-close modal
 * Lazy loading sections
-* Smooth navigation system
+* Smooth navigation
 
 </td>
 </tr>
@@ -74,36 +80,22 @@ The portfolio features a **terminal-inspired cyber UI**, smooth animations, and 
 
 ## 🛠️ Tech Stack
 
-* **HTML5**
-* **CSS3**
-
-  * Grid & Flexbox
-  * Custom Animations
-  * Glass UI Effects
-* **Vanilla JavaScript**
-
-  * Intersection Observer API
-  * DOM Manipulation
-  * Modal System
-* ❌ No frameworks / No dependencies
+* HTML5
+* CSS3 (Grid, Flexbox, Animations)
+* Vanilla JavaScript
+* Intersection Observer API
+* No external frameworks
 
 ---
 
 ## 🚀 Quick Start
 
 ```bash
-# Clone the repository
 git clone https://github.com/Skyro26/Cyber-Portfolio.git
-
-# Open project
 cd Cyber-Portfolio
 
-# Option 1: Open directly
-start index.html
-
-# Option 2: Run local server (recommended)
+# Run locally
 python -m http.server 8000
-# Visit: http://localhost:8000
 ```
 
 ---
@@ -115,7 +107,6 @@ cyber-portfolio/
 │
 ├── index.html
 ├── README.md
-├── LICENSE
 │
 └── src/
     ├── assets/
@@ -135,89 +126,30 @@ cyber-portfolio/
 
 ## 🎨 Customization
 
-### 🎯 Colors
-
-Edit in `src/css/main.css`:
+Edit colors in `main.css`:
 
 ```css
 #00FF8C  /* Neon Green */
 #00D9FF  /* Cyan */
-#121212  /* Dark Background */
+#121212  /* Background */
 ```
-
-### ✏️ Content Updates
-
-| File         | Purpose                    |
-| ------------ | -------------------------- |
-| `index.html` | Personal details, sections |
-| `main.css`   | Design & layout            |
-| `main.js`    | Animations & logic         |
-
----
-
-## ⚡ Performance
-
-* ✅ Lightweight (no frameworks)
-* ✅ Optimized animations
-* ✅ Lazy loading sections
-* ✅ Fast load time
-
-**Lighthouse Score:**
-
-* 🚀 Performance: 95+
-* ♿ Accessibility: 90+
-* 🔒 Best Practices: 95+
-* 🔍 SEO: 95+
-
----
-
-## 🌐 Compatibility
-
-✔ Chrome
-✔ Firefox
-✔ Edge
-✔ Safari
-
-📱 Fully responsive (mobile-friendly)
 
 ---
 
 ## 🧠 Future Enhancements
 
-* [ ] Dark / Light mode toggle
-* [ ] Blog CMS integration
-* [ ] Project detail pages
-* [ ] Resume download analytics
-* [ ] PWA support
-* [ ] Multi-language support
-* [ ] Admin dashboard
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repo
-2. Create a new branch
-3. Commit changes
-4. Push
-5. Open Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+* Dark/light mode
+* Blog CMS
+* Project pages
+* Analytics integration
+* PWA support
 
 ---
 
 ## 👨‍💻 Author
 
 **Preet (serozr)**
-🔗 GitHub: https://github.com/Skyro26
-🐦 Twitter: https://twitter.com/serodxr
-🌐 Portfolio: (Add your live link)
+GitHub: https://github.com/Skyro26
 
 ---
 
@@ -225,14 +157,14 @@ This project is licensed under the **MIT License**.
 
 If you like this project:
 
-⭐ Star the repository
+⭐ Star the repo
 🐛 Report issues
-📢 Share with others
+📢 Share
 
 ---
 
 <div align="center">
 
-⚡ Built with passion for Cybersecurity & Intelligence ⚡
+⚡ Built with passion for Cybersecurity ⚡
 
 </div>
