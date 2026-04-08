@@ -1,30 +1,38 @@
 <div align="center">
 
-# 🚀 Cyber Portfolio
+# 🚀 Cyber Intelligence Portfolio
 
-### Modern Developer Portfolio with Terminal-Inspired Design
-**Terminal-inspired | Cyber-themed | Responsive**
-<!-- <a href="https://serozr.me/cyber-portfolio" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Click_to_Check_Live-00CC00?style=for-the-badge&logoColor=black" alt="Live Demo" height="35">
-</a> -->
+### 🔍 Cyber Investigator • OSINT Analyst • Threat Intelligence Enthusiast
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-<!-- [![GitHub stars](https://img.shields.io/github/stars/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/network/members) -->
+**Terminal-inspired | Cyber-themed | Fully Responsive**
 
+<!-- Live Demo (add when deployed)
+<a href="https://your-portfolio-link.com" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_Live_Demo-00FF8C?style=for-the-badge&logoColor=black" height="35">
+</a>
+-->
+
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![Built With](https://img.shields.io/badge/Built%20With-HTML%20%7C%20CSS%20%7C%20JS-00FF8C)
+![Status](https://img.shields.io/badge/Status-Active-00D9FF)
 
 </div>
 
 ---
 
-
 ## 👋 About This Portfolio
 
-This is my personal **Cyber Portfolio**, designed to showcase my skills as an **IT Support professional and entry-level Network Engineer**.  
-The portfolio features a terminal-inspired UI, modern animations, and a clean cyber-themed design to present my experience, skills, projects, and certifications in a professional way.
+This is my personal **Cybersecurity Portfolio**, designed to showcase my skills in:
+
+* 🕵️ **Cyber Investigation**
+* 🌐 **OSINT & Digital Intelligence**
+* ⚡ **Threat Intelligence & Analysis**
+* 🛡️ **Offensive Security Basics**
+* 🌍 **Network & Infrastructure Analysis**
+
+The portfolio features a **terminal-inspired cyber UI**, smooth animations, and a structured layout to present my experience, certifications, and research work professionally.
 
 ---
-
 
 ## ✨ Features
 
@@ -33,47 +41,70 @@ The portfolio features a terminal-inspired UI, modern animations, and a clean cy
 <td width="50%">
 
 ### 🎨 Design & UI
-- Terminal boot screen animation
-- Cyberpunk aesthetic (`#00FF8C`, `#00D9FF`)
-- Glassmorphism effects
-- Scroll-triggered animations
-- Fully responsive design
+
+* Terminal boot animation 🔥
+* Cyberpunk theme (`#00FF8C`, `#00D9FF`)
+* Glassmorphism UI
+* Smooth scroll & fade animations
+* Fully responsive (mobile + desktop)
 
 </td>
 <td width="50%">
 
-### 🛠️ Technical Stack
-- Pure Vanilla JavaScript
-- CSS Grid & Flexbox
-- Custom CSS animations
-- Intersection Observer API
-- Zero dependencies
+### 🧠 Functionality
+
+* Interactive certificate viewer (modal)
+* Background scroll lock on modal
+* Click-outside-to-close modal
+* Lazy loading sections
+* Smooth navigation system
 
 </td>
 </tr>
 </table>
 
-### 📋 Complete Sections
-**Hero** • **About** • **Skills** • **Experience** • **Education** • **Certifications** • **Projects** • **Blog** • **Contact**
+---
+
+## 📂 Sections Included
+
+**Hero** • **About** • **Skills** • **Experience** • **Education**
+**Certifications** • **Projects** • **Blog** • **Contact**
+
+---
+
+## 🛠️ Tech Stack
+
+* **HTML5**
+* **CSS3**
+
+  * Grid & Flexbox
+  * Custom Animations
+  * Glass UI Effects
+* **Vanilla JavaScript**
+
+  * Intersection Observer API
+  * DOM Manipulation
+  * Modal System
+* ❌ No frameworks / No dependencies
 
 ---
 
 ## 🚀 Quick Start
 
 ```bash
-# Clone repository
+# Clone the repository
 git clone https://github.com/Skyro26/Cyber-Portfolio.git
-cd cyber-portfolio
+
+# Open project
+cd Cyber-Portfolio
 
 # Option 1: Open directly
 start index.html
 
-# Option 2: Use local server (recommended)
+# Option 2: Run local server (recommended)
 python -m http.server 8000
-# Then visit: http://localhost:8000
+# Visit: http://localhost:8000
 ```
-
-> **Requirements:** Modern web browser (Chrome, Firefox, Safari, Edge)
 
 ---
 
@@ -82,102 +113,126 @@ python -m http.server 8000
 ```
 cyber-portfolio/
 │
-├── index.html            # Main HTML entry point
-├── LICENSE               # MIT License
-├── README.md             # Project documentation
+├── index.html
+├── README.md
+├── LICENSE
 │
-└── src/                  # Source files
-  ├── assets/           # Static assets
-  |   └── resume/
-  │       └── preet_vachhani_it_support_resume.pdf
-  │   └── images/       # Image files
-  │
-  ├── css/              # Stylesheets
-  │   ├── animations.css # Custom animation keyframes
-  │   └── main.css       # Main stylesheet
-  │
-  └── js/               # JavaScript files
-    └── main.js        # Interactions and animations
+└── src/
+    ├── assets/
+    │   ├── certificates/
+    │   ├── resume/
+    │   └── images/
+    │
+    ├── css/
+    │   ├── animations.css
+    │   └── main.css
+    │
+    └── js/
+        └── main.js
 ```
 
 ---
 
 ## 🎨 Customization
 
-### 🎨 Colors
-Edit `src/css/main.css`:
+### 🎯 Colors
+
+Edit in `src/css/main.css`:
+
 ```css
-#00FF8C  /* Primary - Neon Green */
-#00D9FF  /* Secondary - Cyan */
-#121212  /* Background */
+#00FF8C  /* Neon Green */
+#00D9FF  /* Cyan */
+#121212  /* Dark Background */
 ```
 
-### ✏️ Content
-| File | What to Change |
-|------|---------------|
-| `index.html` | Personal info, projects, skills |
-| `src/css/main.css` | Styles, colors, layouts |
-| `src/js/main.js` | Animations, interactions |
+### ✏️ Content Updates
 
----
-
-## 🌐 Compatibility
-
-**Browsers:** Chrome, Firefox, Safari, Edge (Latest versions) • **Mobile:** Responsive design (< 768px)
+| File         | Purpose                    |
+| ------------ | -------------------------- |
+| `index.html` | Personal details, sections |
+| `main.css`   | Design & layout            |
+| `main.js`    | Animations & logic         |
 
 ---
 
 ## ⚡ Performance
 
-✅ Intersection Observer lazy loading • ✅ CSS-based animations • ✅ Zero dependencies • ✅ Optimized assets
+* ✅ Lightweight (no frameworks)
+* ✅ Optimized animations
+* ✅ Lazy loading sections
+* ✅ Fast load time
 
-**Lighthouse:** Performance 95+ • Accessibility 90+ • Best Practices 95+ • SEO 95+
+**Lighthouse Score:**
+
+* 🚀 Performance: 95+
+* ♿ Accessibility: 90+
+* 🔒 Best Practices: 95+
+* 🔍 SEO: 95+
 
 ---
 
-## 🛠️ Built With
+## 🌐 Compatibility
 
-**HTML5** • **CSS3** (Grid, Flexbox, Custom Properties, Keyframes) • **Vanilla JavaScript** (Intersection Observer, DOM APIs)
+✔ Chrome
+✔ Firefox
+✔ Edge
+✔ Safari
+
+📱 Fully responsive (mobile-friendly)
 
 ---
 
-## 📝 Future Enhancements
+## 🧠 Future Enhancements
 
-- [ ] Dark/light theme toggle
-- [ ] Form backend integration
-- [ ] Blog CMS integration
-- [ ] Project detail pages
-- [ ] PWA support
-- [ ] Multilingual support
-- [ ] Admin panel
-- [ ] Analytics tracking
+* [ ] Dark / Light mode toggle
+* [ ] Blog CMS integration
+* [ ] Project detail pages
+* [ ] Resume download analytics
+* [ ] PWA support
+* [ ] Multi-language support
+* [ ] Admin dashboard
 
 ---
 
 ## 🤝 Contributing
 
-Contributions welcome! Fork → Branch → Commit → Push → Pull Request
+Contributions are welcome!
+
+1. Fork the repo
+2. Create a new branch
+3. Commit changes
+4. Push
+5. Open Pull Request
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**.
 
 ---
 
 ## 👨‍💻 Author
 
-**serozr** • [GitHub](https://github.com/Skyro26) • [Twitter](https://twitter.com/serodxr) • [Portfolio](https://www.serozr.me/)
+**Preet (serozr)**
+🔗 GitHub: https://github.com/Skyro26
+🐦 Twitter: https://twitter.com/serodxr
+🌐 Portfolio: (Add your live link)
+
+---
 
 ## 💬 Support
 
-Give it a ⭐️ if you like this project! For issues or questions, open an issue on GitHub.
+If you like this project:
+
+⭐ Star the repository
+🐛 Report issues
+📢 Share with others
 
 ---
 
 <div align="center">
 
-<!-- **Made with ❤️ by [Preet](https://github.com/Skyro26)** -->
+⚡ Built with passion for Cybersecurity & Intelligence ⚡
 
 </div>
